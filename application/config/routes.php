@@ -57,10 +57,10 @@ $route['admin/login'] = 'administrator/admin_auth_controller/index';
 $route['admin/logout'] = 'administrator/admin_auth_controller/logout';
 
 //admin-kategori
-$route['admin/kategori'] = 'administrator/kategori_controller/index';
-$route['admin/kategori/tambah'] = 'administrator/kategori_controller/tambah_kategori';
-$route['admin/kategori/ubah/(:num)'] = 'administrator/kategori_controller/ubah_kategori/$1';
-$route['admin/kategori/hapus/(:num)'] = 'administrator/kategori_controller/hapus_kategori/$1';
+$route['admin/kategori'] = 'administrator/Kategori_controller/index';
+$route['admin/kategori/tambah'] = 'administrator/Kategori_controller/tambah_kategori';
+$route['admin/kategori/ubah/(:num)'] = 'administrator/Kategori_controller/ubah_kategori/$1';
+$route['admin/kategori/hapus/(:num)'] = 'administrator/Kategori_controller/hapus_kategori/$1';
 
 //admin-produk
 $route['admin/produk'] = 'administrator/produk_controller/index';
@@ -73,3 +73,44 @@ $route['admin/produk/hapus_gambar/(:num)'] = 'administrator/produk_controller/ha
 
 //admin-ubah gambar produk (dalam ubah_produk.php)
 $route['admin/produk/ubah_gambar/(:num)'] = 'administrator/produk_controller/ubah_gambar_satuan/$1';
+
+
+#pelanggan
+$route['login'] = 'Pelanggan_controller/login';
+$route['register'] = 'Pelanggan_controller/register';
+$route['logout'] = 'Pelanggan_controller/logout';
+
+#Profil
+$route['profil'] = 'Profil/index';
+
+#ecom
+$route['produk'] = 'Produk_controller/detail';
+$route['produk/(:num)'] = 'Produk_controller/detail/$1';
+
+#Keranjang
+$route['keranjang'] = 'Keranjang_controller/index';
+$route['keranjang/tambah'] = 'Keranjang_controller/tambah';
+$route['keranjang/ubah'] = 'Keranjang_controller/ubah_keranjang';
+$route['keranjang/hapus'] = 'Keranjang_controller/hapus_produk_keranjang';
+
+#Pesanan
+$route['pesanan'] = 'Pesanan_controller/index';
+$route['pesanan/tambah'] = 'Pesanan_controller/tambah_pesanan';
+
+#pembayaran (sisi pelanggan)
+$route['pembayaran/(:num)'] = 'Pembayaran_controller/index/$1';
+
+#pesanan admin
+$route['admin/pesanan'] = 'administrator/Admin_pesanan_controller/index';
+$route['admin/pesanan/cetak/(:num)'] = 'administrator/Admin_pesanan_controller/cetak_struk/$1';
+
+#Pesanan Admin
+$route['admin/pesanan'] = 'administrator/Admin_pesanan_controller/index';
+$route['admin/pesanan/cetak/(:num)'] = 'administrator/Admin_pesanan_controller/cetak_struk/$1';
+$route['admin/pesanan/input-kirim/(:num)'] = 'administrator/Admin_pesanan_controller/input_pengiriman/$1';
+$route['admin/pesanan/data-kirim/(:num)'] = 'administrator/Admin_pesanan_controller/data_kirim/$1';
+$route['admin/pesanan/cetak-kirim/(:num)'] = 'administrator/Admin_pesanan_controller/cetak_kirim/$1';
+
+#Laporan Admin
+$route['admin/laporan'] = 'administrator/Admin_laporan_controller/index';
+

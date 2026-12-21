@@ -1,7 +1,7 @@
 <?php
 defined('BASEPATH') or exit('No direct script access allowed');
 
-class produk_model extends CI_Model {
+class Produk_model extends CI_Model {
 
     private $_table = "produk";
 
